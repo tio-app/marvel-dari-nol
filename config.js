@@ -3,5 +3,5 @@ window.MCU_CONFIG = {
   analyticsId: 'G-LYB9PVCTSQ',
   bookId: 'marvel_dari_nol',
   firstSeconds: 30, firstPages: 1, finalPage: 10,
-  minGapSeconds: 45
+  minGapSeconds: 15
 };

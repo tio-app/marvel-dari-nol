@@ -69,3 +69,6 @@ html:fullscreen::backdrop{background:#f9f9f8}
 .app:not(.rotated).mobile .top .tools button:not(#supportBtn){width:29px;min-width:29px}
 @media(max-width:340px){.app:not(.rotated).mobile .top .tools button:not(#supportBtn){width:25px;min-width:25px}}
 #promoNote{color:var(--fg);font-size:13px;line-height:1.5;margin:8px 0}
+
+/* Mobile blank page colour, matching the emerald background edge. */
+.app.mobile .native-page{background:#0B1311}
